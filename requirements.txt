@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+fastmcp
+fastapi
+sqlalchemy
+psycopg[binary]
+alembic
+pydantic-settings
+pyjwt
+pwdlib[argon2]
+python-multipart
+python-dotenv
